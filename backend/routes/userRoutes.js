@@ -1,6 +1,6 @@
 const express = require('express');
 const { getUserAnalytics, getUploadSignature } = require('../controllers/userController');
-const { protect } = require('../middlewares/authMiddleware');
+const { protect } = require('../middleware/authMiddleware');
 
 const router = express.Router();
 

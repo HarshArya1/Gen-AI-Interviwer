@@ -23,7 +23,10 @@ connectDB();
 app.use(express.json()); // Parses incoming JSON payloads
 app.use(cookieParser());
 app.use(express.urlencoded({ extended: true }));
-app.use(cors()); // Allow frontend communication
+app.use(cors({
+  origin: 'http://localhost:5173',
+  credentials: true
+})); // Allow frontend communication with cookies
 app.use(helmet()); // Secure HTTP headers
 
 if (process.env.NODE_ENV === 'development') {
