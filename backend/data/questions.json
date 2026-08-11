@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "difficulty": "Easy",
+    "category": "Arrays",
+    "description": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.\n\n**Example:**\nInput: nums = [2,7,11,15], target = 9\nOutput: [0,1]",
+    "starterCode": {
+      "javascript": "function twoSum(nums, target) {\n  // Write your code here\n}",
+      "python": "def two_sum(nums, target):\n    # Write your code here\n    pass",
+      "cpp": "class Solution {\npublic:\n    vector twoSum(vector& nums, int target) {\n        // Write your code here\n    }\n};"
+    },
+    "testCases": [
+      { "input": "[2,7,11,15]\n9", "expectedOutput": "[0,1]", "isHidden": false },
+      { "input": "[3,2,4]\n6", "expectedOutput": "[1,2]", "isHidden": false },
+      { "input": "[3,3]\n6", "expectedOutput": "[0,1]", "isHidden": true }
+    ]
+  }
+]
